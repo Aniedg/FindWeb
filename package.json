@@ -1,0 +1,25 @@
+{
+  "name": "sg-find-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SG FIND marketing website + legal pages (Vite + React + Node server).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/copy-static.js",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  },
+  "license": "UNLICENSED"
+}
+
+
