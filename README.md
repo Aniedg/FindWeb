@@ -1,44 +1,29 @@
-# SG FIND — Web (Vite + React)
+# SG FIND website
 
-This repository contains a **proper React app** (with `node_modules`) for the SG FIND mobile app, plus polished **Privacy Policy** and **Terms** pages.
+A website for SG FIND, a lost-and-found app idea for Singapore. It explains how someone can post a lost item, share an optional route to help others search, and coordinate a return. It also contains the project's privacy and terms pages.
 
-## Files
+![Screens from the SG FIND app](Photos1.jpg)
 
-- `src/`: React app source
-- `index.html`: Vite entry HTML
-- `server.js`: Node production server (serves `dist/` with SPA fallback)
-- `vite.config.js`: Vite config (includes dev middleware for root screenshots)
-- `privacypolicy.html` / `termsandconditions.html`: optional legacy standalone legal pages (copied into `dist/` on build)
-- `Photos1.jpg` … `Photos5.jpg`: app screenshots used on the landing page
+## What is in this repo
 
-## Preview locally
+This is the **website**, built with React and Vite. The companion mobile app is in a separate private repository, so this repo does not contain the app's backend or prove that every feature described on the landing page is live.
 
-### 1) Install
+The main landing page is in `src/pages/Landing.jsx`. Additional pages cover privacy and terms.
 
-```bash
-cd /Users/anirudhdaga/Documents/FindWeb
+## Run it
+
+```sh
 npm install
-```
-
-### 2) Run dev server
-
-```bash
 npm run dev
 ```
 
-Vite will print a local URL (typically `http://localhost:5173`).
+To build and preview the production version:
 
-### 3) Build + run production server
-
-```bash
+```sh
 npm run build
 npm start
 ```
 
-Open `http://127.0.0.1:3000/`
+Open the address printed by Vite for development, or `http://localhost:3000/` for the production server. The screenshot files at the repository root are used by the landing page.
 
-## Customize
-
-- **App store links**: update the “Get the app” button in `src/components/Topbar.jsx` (search for `Get the app`) to point to your App Store / Play Store URLs.
-- **Contact email**: update `sgfindapp@gmail.com` across pages if needed.
-- **Brand name / tagline**: update the hero section in `src/pages/Landing.jsx`.
+The download button currently opens an email request rather than an app-store listing. Update it when there is a public release.
